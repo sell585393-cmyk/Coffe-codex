@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-crema text-espresso font-body antialiased;
+  background-image: linear-gradient(120deg, rgba(246, 238, 229, 0.95), rgba(233, 220, 203, 0.4));
+}
+
+::selection {
+  @apply bg-caramel text-crema;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10;
+}
+
+.glass-panel {
+  @apply border border-white/40 bg-white/20 backdrop-blur-md;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-caramel focus-visible:ring-offset-2 focus-visible:ring-offset-crema;
+}
